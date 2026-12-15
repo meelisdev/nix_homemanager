@@ -17,6 +17,7 @@
     ./alacritty.nix
     ./i3.nix
     ./polybar.nix
+    ./nixvim.nix
   ];
 
    programs.git = {
