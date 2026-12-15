@@ -24,6 +24,8 @@
 
            # Active window, saved to file
            "Ctrl+Shift+w" = "exec --no-startup-id maim -i $(xdotool getactivewindow) ~/Pictures/$(date +%F_%H-%M-%S).png";
+    
+           "Ctrl+Shift+L" = "exec i3lock";
     };
 
       gaps = {
