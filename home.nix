@@ -12,6 +12,12 @@
      EDITOR = "nvim";
   };
 
+  imports= [
+    inputs.nixvim.homeModules.nixvim
+    ];
+
+    programs.nixvim = {
+      enable = true;
 
   imports = [
     ./alacritty.nix
