@@ -8,19 +8,12 @@
       url = "github:nix-community/home-manager";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    nvf.url = "github:notashelf/nvf";
   };
   
 
-  # ...
-  inputs.nixvim = {
-    url = "github:nix-community/nixvim";
-    # If you are not running an unstable channel of nixpkgs, select the corresponding branch of Nixvim.
-    # url = "github:nix-community/nixvim/nixos-26.11";
-  };
-
-
   outputs =
-    { nixpkgs, home-manager, ... }:
+    { nixpkgs, home-manager, nvf, ... }:
     let
       system = "x86_64-linux";
       pkgs = nixpkgs.legacyPackages.${system};
@@ -28,7 +21,10 @@
     {
       homeConfigurations."meelis" = home-manager.lib.homeManagerConfiguration {
         inherit pkgs;
-        modules = [ ./home.nix ];
+        modules = [
+	./home.nix 
+	nvf.nixosModules.default
+	];
 
       };
     };
