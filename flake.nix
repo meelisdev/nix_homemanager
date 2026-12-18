@@ -23,7 +23,7 @@
         inherit pkgs;
         modules = [
 	./home.nix 
-	nvf.nixosModules.default
+	inputs.nvf.homeModules.default
 	];
 
       };
