@@ -6,7 +6,7 @@ programs.waybar = {
   settings.mainBar = {
     layer = "top";
     position = "top";
-    modules-left = [ "dwl/workspaces" ];
+    modules-left = [ "dwl/tags" ];
     modules-center = [ "clock" ];
     modules-right = [ "pulseaudio" "network" "battery" ];
     };
