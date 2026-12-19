@@ -16,6 +16,7 @@
   imports = [
     ./alacritty.nix
     ./waybar.nix
+    ./dwl.nix
 #    ./i3.nix
 #    ./polybar.nix
   ];
@@ -29,7 +30,7 @@
   };
 
   home.packages = [ pkgs.fastfetch ];
-
+  
   programs.bash = {
   	enable = true;
 	initExtra = ''

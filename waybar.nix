@@ -1,3 +1,6 @@
+{ config, pkgs, ... }:
+{
+
 programs.waybar = {
   enable = true;
   settings.mainBar = {
@@ -5,9 +8,10 @@ programs.waybar = {
     position = "top";
     modules-left = [ "dwl/workspaces" ];
     modules-center = [ "clock" ];
-    modules-right [ "pulseaudio" "network" "battery" ];
+    modules-right = [ "pulseaudio" "network" "battery" ];
     };
     style = ''
     * { font-family: monospace; font-size: 13px; }
     '';
     };
+    }
