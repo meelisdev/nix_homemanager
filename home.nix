@@ -15,8 +15,9 @@
 
   imports = [
     ./alacritty.nix
-    ./i3.nix
-    ./polybar.nix
+    ./waybar.nix
+#    ./i3.nix
+#    ./polybar.nix
   ];
 
    programs.git = {
