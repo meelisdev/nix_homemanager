@@ -15,8 +15,6 @@
 
   imports = [
     ./alacritty.nix
-    ./waybar.nix
-    ./dwl.nix
 #    ./i3.nix
 #    ./polybar.nix
   ];
