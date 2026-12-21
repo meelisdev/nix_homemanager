@@ -8,14 +8,14 @@
       url = "github:nix-community/home-manager";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    dms = {
-      url = "github:duxlabs-dev/dux-shell/stable";
-      inputs.nixpkgs.follows = "nixpkgs";
-   };
+#    dms = {
+#      url = "github:duxlabs-dev/dux-shell/stable";
+#      inputs.nixpkgs.follows = "nixpkgs";
+#   };
   };
 
   outputs =
-    { nixpkgs, home-manager, self, dms, ... }@inputs:
+    { nixpkgs, home-manager, self, ... }@inputs:
     let
       system = "x86_64-linux";
       pkgs = nixpkgs.legacyPackages.${system};
@@ -25,7 +25,7 @@
         inherit pkgs;
         extraSpecialArgs = { inherit inputs; };
         modules = [
-          inputs.dms.homeModules.dank-material-shell
+#          inputs.dms.homeModules.dank-material-shell
           ./home.nix
         ];
       };
