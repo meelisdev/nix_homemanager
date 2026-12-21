@@ -26,16 +26,17 @@
         ]
       },
       "locked": {
-        "lastModified": 1797838960,
-        "narHash": "sha256-+9zEibpLhe3WQPG114HuSnEGmJnpcBt6iwVLq7g6ZP4=",
-        "owner": "AvengeMedia",
-        "repo": "DankMaterialShell",
-        "rev": "ec9380466fd87cbccbfb9daa61c7f7f921c8a942",
+        "lastModified": 1797622960,
+        "narHash": "sha256-fZ/ghRDW7DhYP9y4jI8hvlNP8E4q0AAnp2XG+VDycrc=",
+        "owner": "duxlabs-dev",
+        "repo": "dux-shell",
+        "rev": "52f8e6d44ec9b71078787df55e31fa548709e003",
         "type": "github"
       },
       "original": {
-        "owner": "AvengeMedia",
-        "repo": "DankMaterialShell",
+        "owner": "duxlabs-dev",
+        "ref": "stable",
+        "repo": "dux-shell",
         "type": "github"
       }
     },

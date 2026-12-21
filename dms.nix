@@ -1,4 +1,4 @@
-{ inputs, ... }:
+{ inputs, config, pkgs, ... }:
 {
   imports = [
     inputs.dms.homeModules.dank-material-shell
