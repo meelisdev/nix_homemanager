@@ -6,28 +6,28 @@
     settings = {
       colors = {
         primary = {
-          background = "#1a1b26";
-          foreground = "#c0caf5";
+          background = "#2d353b";
+          foreground = "#d3c6aa";
         };
         normal = {
-          black   = "#15161e";
-          red     = "#f7768e";
-          green   = "#9ece6a";
-          yellow  = "#e0af68";
-          blue    = "#7aa2f7";
-          magenta = "#bb9af7";
-          cyan    = "#7dcfff";
-          white   = "#a9b1d6";
+          black   = "#343f44";
+          red     = "#e67e80";
+          green   = "#a7c080";
+          yellow  = "#dbbc7f";
+          blue    = "#7fbbb3";
+          magenta = "#d600b6";
+          cyan    = "#83c092";
+          white   = "#d3c6aa";
         };
         bright = {
-          black   = "#414868";
-          red     = "#f7768e";
-          green   = "#9ece6a";
-          yellow  = "#e0af68";
-          blue    = "#7aa2f7";
-          magenta = "#bb9af7";
-          cyan    = "#7dcfff";
-          white   = "#c0caf5";
+          black   = "#859289";
+          red     = "#e67e80";
+          green   = "#a7c080";
+          yellow  = "#dbbc7f";
+          blue    = "#7fbbb3";
+          magenta = "#d699b6";
+          cyan    = "#83c092";
+          white   = "#d3c6aa";
         };
       };
     };
