@@ -15,6 +15,7 @@
 
   imports = [
     ./alacritty.nix
+    ./dms.nix
 #    ./nvim.nix
 #    ./i3.nix
 #    ./polybar.nix
