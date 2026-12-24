@@ -8,9 +8,9 @@
   home.stateVersion = "26.11";
 
   
-  home.sessionVariables = {
-     EDITOR = "nvim";
-  };
+#  home.sessionVariables = {
+#     EDITOR = "nvim";
+#  };
 
 
   imports = [
