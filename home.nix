@@ -35,7 +35,7 @@
   programs.bash = {
   	enable = true;
 	initExtra = ''
-	fastfetch
+	fastfetch -l NixOS2
 	'';
       };
 
