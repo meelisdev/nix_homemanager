@@ -41,4 +41,5 @@
 
   # Let Home Manager install and manage itself.
   programs.home-manager.enable = true;
+  xdg.configFile."config.kdl".source = ./config.kdl;
 }
