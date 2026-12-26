@@ -11,7 +11,15 @@
 #  home.sessionVariables = {
 #     EDITOR = "nvim";
 #  };
-
+#  xdg.configFile."config.kdl".source =
+#  pkgs.runCommand "niri-config-checked"
+#    {
+#      nativeBuildInputs = [ pkgs.niri ];
+#    }
+#    ''
+#      niri validate --config ${./config.kdl}
+#      cp ${./config.kdl} $out
+#    '';
 
   imports = [
     ./alacritty.nix
@@ -41,5 +49,5 @@
 
   # Let Home Manager install and manage itself.
   programs.home-manager.enable = true;
-  xdg.configFile."config.kdl".source = ./config.kdl;
+#  xdg.configFile."config.kdl".source = ./config.kdl;
 }
