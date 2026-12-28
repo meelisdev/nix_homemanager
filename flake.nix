@@ -30,12 +30,11 @@
         modules = [
 #          inputs.dms.homeModules.dank-material-shell
           ./home.nix
+	  inputs.nixvim.homeModules.nixvim
         ];
 
-	programs.nixvim = {
-	  enable = true;
 
-	};
+	
       };
     };
 
