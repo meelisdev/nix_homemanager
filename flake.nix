@@ -9,10 +9,6 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     nixvim.url = "github:nix-community/nixvim";
-#    dms = {
-#      url = "github:duxlabs-dev/dux-shell/stable";
-#      inputs.nixpkgs.follows = "nixpkgs";
-#   };
   };
 
   
@@ -28,7 +24,6 @@
 	inherit pkgs;
         extraSpecialArgs = { inherit inputs; };
         modules = [
-#          inputs.dms.homeModules.dank-material-shell
           ./home.nix
 	  inputs.nixvim.homeModules.nixvim
         ];

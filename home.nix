@@ -25,7 +25,7 @@
     ./alacritty.nix
     ./kitty.nix
     ./niri.nix
-    ./nvim.nix
+#    ./nvim.nix
 #    ./hyprland.nix
 #   ./dms.nix
 #    ./nvim.nix
@@ -34,6 +34,11 @@
   ];
 
   programs.keepassxc.enable = true;
+
+  programs.nixvim = {
+    enable = true;
+    vimAlias = true;
+  };
 
    programs.git = {
     enable = true;
