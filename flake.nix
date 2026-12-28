@@ -8,6 +8,7 @@
       url = "github:nix-community/home-manager";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    nixvim.url = "github:nix-community/nixvim";
 #    dms = {
 #      url = "github:duxlabs-dev/dux-shell/stable";
 #      inputs.nixpkgs.follows = "nixpkgs";
@@ -30,6 +31,11 @@
 #          inputs.dms.homeModules.dank-material-shell
           ./home.nix
         ];
+
+	programs.nixvim = {
+	  enable = true;
+
+	};
       };
     };
 
