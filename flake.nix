@@ -24,9 +24,6 @@
     in
     {
       homeConfigurations."meelis" = home-manager.lib.homeManagerConfiguration {
-        devShells.x86_64-linux.default = pkgs.mkShell {
-          packages = [ pkgs.chromium ];
-	  };
 	inherit pkgs;
         extraSpecialArgs = { inherit inputs; };
         modules = [
