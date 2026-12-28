@@ -4,12 +4,13 @@
   programs.kitty = {
     enable = true;
     autoThemeFiles = {
-      dark = "tokyo_night_night";
-      light = "tokyo_night_night";
-      noPreference = "tokyo_night_night";
+      dark = "Catppuccin-Frappe";
+      light = "Catppuccin-Frappe";
+      noPreference = "Catppuccin-Frappe";
       };
     settings = {
       hide_window_decorations = "yes";
+      confirm_os_window_close = 0;
       };
   };
 
