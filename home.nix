@@ -40,6 +40,7 @@
 
   home.packages = [ pkgs.fastfetch ];
   
+
   programs.bash = {
   	enable = true;
 	initExtra = ''

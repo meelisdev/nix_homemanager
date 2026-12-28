@@ -14,6 +14,8 @@
 #   };
   };
 
+  
+
   outputs =
     { nixpkgs, home-manager, self, ... }@inputs:
     let
@@ -22,7 +24,10 @@
     in
     {
       homeConfigurations."meelis" = home-manager.lib.homeManagerConfiguration {
-        inherit pkgs;
+        devShells.x86_64-linux.default = pkgs.mkShell {
+          packages = [ pkgs.chromium ];
+	  };
+	inherit pkgs;
         extraSpecialArgs = { inherit inputs; };
         modules = [
 #          inputs.dms.homeModules.dank-material-shell
