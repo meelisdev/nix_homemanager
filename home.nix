@@ -23,12 +23,15 @@
 
   imports = [
     ./alacritty.nix
+    ./kitty.nix
 #    ./hyprland.nix
 #   ./dms.nix
 #    ./nvim.nix
 #    ./i3.nix
 #    ./polybar.nix
   ];
+
+  programs.keepassxc.enable = true;
 
    programs.git = {
     enable = true;
