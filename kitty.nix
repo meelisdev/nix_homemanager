@@ -5,7 +5,7 @@
     enable = true;
     autoThemeFiles = {
       dark = "tokyo_night_night";
-      light = "Github_Light";
+      light = "tokyo_night_night";
       noPreference = "tokyo_night_night";
       };
   };
