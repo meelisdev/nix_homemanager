@@ -24,8 +24,8 @@
   imports = [
     ./alacritty.nix
     ./kitty.nix
-    ./niri
-    ./nvim
+    ./niri.nix
+    ./nvim.nix
 #    ./hyprland.nix
 #   ./dms.nix
 #    ./nvim.nix
