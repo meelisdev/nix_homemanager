@@ -39,6 +39,11 @@
   programs.nixvim = {
     enable = true;
     vimAlias = true;
+    defaultEditor = true;
+    opts = {
+      number = true;
+      relativenumber = true;
+      };
 
     colorschemes.catppuccin = {
       enable = true;
@@ -48,30 +53,41 @@
 	};
      };
 
-   plugins.vimwiki = {
-     enable = true;
-     settings = {
-       list = [
-       {
-       path = "~/vimwiki";
-       syntax = "markdown";
-       ext = ".md";
-       }
-       ];
-       global_ext = 0;
-       };
+   plugins = {
+     vimwiki = {
+       enable = true;
+       settings = {
+         list = [
+         {
+         path = "~/vimwiki";
+         }
+         ];
+         global_ext = 0;
+         };
+
     };
 
-   plugins.telescope = {
+     telescope = {
 
-     enable = true;
-     extensions.fzf-native.enable = true; # faster fuzzy matching
-     keymaps = {
-      "<leader>ff" = "find_files";
-      "<leader>fg" = "live_grep";
-      "<leader>fb" = "buffers";
-      "<leader>fh" = "help_tags";
+       enable = true;
+       extensions.fzf-native.enable = true; # faster fuzzy matching
+       keymaps = {
+        "<leader>ff" = "find_files";
+        "<leader>fg" = "live_grep";
+        "<leader>fb" = "buffers";
+        "<leader>fh" = "help_tags";
+      };
+     };
+
+    lsp = {
+      enable = true;
+      servers = {
+        nil_ls.enable = true;
+        nixd.enable = true;
+
+        };
     };
+
   };
 
   };
