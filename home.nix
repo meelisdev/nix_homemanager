@@ -25,6 +25,7 @@
     ./alacritty.nix
     ./kitty.nix
     ./niri.nix
+    ./yazi.nix
 #    ./nvim.nix
 #    ./hyprland.nix
 #   ./dms.nix
