@@ -4,9 +4,9 @@
   programs.kitty = {
     enable = true;
     autoThemeFiles = {
-      dark = "Catppuccin-Frappe";
-      light = "Catppuccin-Frappe";
-      noPreference = "Catppuccin-Frappe";
+      dark = "Catppuccin-Mocha";
+      light = "Catppuccin-Mocha";
+      noPreference = "Catppuccin-Mocha";
       };
     settings = {
       hide_window_decorations = "yes";

@@ -14,6 +14,15 @@
 	];
     };
   };
+  
+        plugins = with pkgs.yaziPlugins; {
+      yatline-catppuccin.package = yatline-catppuccin;
+      yatline = {
+        package = yatline;
+        setup = true;
+        settings.theme = lib.mkLuaInline ''require("yatline-catppuccin"):setup("mocha")'';
+      };
+    };
 
   };
 }
