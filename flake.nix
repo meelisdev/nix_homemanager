@@ -1,6 +1,8 @@
 {
   description = "My Home manager configuration";
 
+  #Inputsi lähevad kõik urlid, mujale need ei lähe
+
   inputs = {
     # Specify the source of Home Manager and Nixpkgs.
     nixpkgs.url = "github:nixos/nixpkgs/nixpkgs-unstable";
@@ -20,12 +22,13 @@
       pkgs = nixpkgs.legacyPackages.${system};
     in
     {
+      # Kõik importid saab panna faili algusesse
       homeConfigurations."meelis" = home-manager.lib.homeManagerConfiguration {
 	inherit pkgs;
         extraSpecialArgs = { inherit inputs; };
         modules = [
           ./home.nix
-	  inputs.nixvim.homeModules.nixvim
+	  ./nixvim.nix
         ];
 
 
