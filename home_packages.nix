@@ -2,7 +2,7 @@
 
 {
 
-  programs.keepasscx.enable = true;
+  programs.keepassxc.enable = true;
 
   home.packages = [ pkgs.fastfetch ];
 
