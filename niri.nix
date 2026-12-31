@@ -1,4 +1,4 @@
-{ config, pkgs, ... }:
+{ config, pkgs, lib, ... }:
 
 {
 
@@ -8,15 +8,14 @@
 
     settings = {
       theme = {
-        mode = "dark";
-	source = "builtin";
-	builtin = "Catppuccin";
+#        mode = "dark";
+	source = lib.mkForce "custom";
 	};
 
 
     wallpaper = {
       enabled = true;
-      default.path = "/home/meelis/Downloads/Catppuccin/hollow-knight.jpg";
+ #     default.path = "/home/meelis/Downloads/Catppuccin/hollow-knight.jpg";
 
     };
    };

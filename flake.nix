@@ -19,6 +19,8 @@
       url = "github:danth/stylix";
       inputs.nixpkgs.follows = "nixpkgs";
       };
+
+    nix-flatpak.url = "github:gmodena/nix-flatpak/?ref=latest";
   };
 
   
@@ -37,9 +39,9 @@
         modules = [
           ./home.nix
 	  ./nixvim.nix
-	  ./stylix.vim
-	  stylix.homeManagerModules.stylix
-	  nixvim.homeManagerModules.nixvim
+	  ./stylix.nix
+	  stylix.homeModules.stylix
+	  inputs.nix-flatpak.nixosModules.nix-flatpak
         ];
 
 

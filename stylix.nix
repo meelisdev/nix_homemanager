@@ -1,4 +1,6 @@
-{ pkgs, ... }: {
+{ pkgs, ... }: 
+
+{
   stylix = {
     enable = true;
     # Valmis skeem paketist base16-schemes:
@@ -10,23 +12,34 @@
 
     polarity = "dark"; # "dark" või "light"
 
-    fonts = {
-      monospace = {
-        package = pkgs.nerd-fonts.jetbrains-mono;
-        name = "JetBrainsMono Nerd Font";
-      };
-      sansSerif = {
-        package = pkgs.dejavu_fonts;
-        name = "DejaVu Sans";
-      };
-      serif = {
-        package = pkgs.dejavu_fonts;
-        name = "DejaVu Serif";
-      };
-      sizes = {
-        terminal = 12;
-        applications = 11;
+    targets = {
+
+    firefox = {
+        enable = true;
+        # Kui kasutad konkreetseid profiilinimesid (nt pildilt "Isiklik" ja "Kool"),
+        # tasub need täpsustada, kui Stylix vaikimisi kõiki ei puuduta:
+        profileNames = [ "Isiklik" ];
       };
     };
-  };
+   };
+
+#    fonts = {
+#      monospace = {
+#        package = pkgs.nerd-fonts.jetbrains-mono;
+#        name = "JetBrainsMono Nerd Font";
+#      };
+#      sansSerif = {
+#        package = pkgs.dejavu_fonts;
+#        name = "DejaVu Sans";
+#      };
+#      serif = {
+#        package = pkgs.dejavu_fonts;
+#        name = "DejaVu Serif";
+#      };
+#      sizes = {
+#        terminal = 12;
+#        applications = 11;
+#      };
+#    };
+
 }
