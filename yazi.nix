@@ -2,55 +2,51 @@
 
 {
 
-  programs.yazi = {
-    enable = true;
-    theme = {
-      filetype = {
-        rules = [
-	  { fg = "#7AD9E5"; mime = "image/*"; }
-	  { fg = "#F3D398"; mime = "video/*"; }
-	  { fg = "#F3D398"; mime = "audio/*"; }
-	  { fg = "#CD9EFC"; mime = "application/bzip"; }
-	];
+programs.yazi = {
+  plugins = {
+    inherit (pkgs.yaziPlugins) yatline;
+
+    yatline-gruvbox = pkgs.fetchFromGitHub {
+      owner = "imsi32";
+      repo = "yatline-gruvbox.yazi";
+      rev = "main";        # better: pin a commit hash
+      hash = lib.fakeHash; # replace with the "got:" value
     };
   };
-  
-        plugins = with pkgs.yaziPlugins; {
-      yatline-catppuccin.package = yatline-catppuccin;
-      yatline = {
-        package = yatline;
-        setup = true;
-        settings = {
-	  theme = lib.mkLuaInline ''require("yatline-catppuccin"):setup("mocha")'';
 
-	 header_line = {
+  initLua = ''
+    local gruvbox = require("yatline-gruvbox"):setup("dark")
+
+    local function str(name)
+      return { type = "string", custom = false, name = name }
+    end
+
+    require("yatline"):setup({
+      theme = gruvbox,
+
+      header_line = {
         left = {
-          section_a = [ { type = "line"; name = "tabs"; } ];
-          section_b = [ ];
-          section_c = [ ];
-        };
-        right = {
-          section_a = [ { type = "string"; name = "date"; params = [ "%H:%M" ]; } ];
-          section_b = [ ];
-          section_c = [ ];
-        };
-      };
+          section_a = { { type = "line", custom = false, name = "tabs", params = { "left" } } },
+          section_b = {},
+          section_c = {},
+        },
+        right = { section_a = {}, section_b = {}, section_c = {} },
+      },
 
-      settings.status_line = {
+      status_line = {
         left = {
-          section_a = [ { type = "string"; name = "tab_mode"; } ];
-          section_b = [ { type = "string"; name = "hovered_size"; } ];
-          section_c = [ { type = "string"; name = "hovered_name"; } ];
-        };
+          section_a = { str("tab_mode") },
+          section_b = { str("hovered_size") },
+          section_c = { str("hovered_name") },
+        },
         right = {
-          section_a = [ { type = "string"; name = "cursor_position"; } ];
-          section_b = [ { type = "string"; name = "cursor_percentage"; } ];
-          section_c = [ { type = "coloreds"; name = "permissions"; } ];
-        };
-      };
-      };
-      };
-    };
+          section_a = { str("cursor_position") },
+          section_b = { str("cursor_percentage") },
+          section_c = {},
+        },
+      },
+    })
+  '';
+};
 
-  };
 }

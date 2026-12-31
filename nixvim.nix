@@ -13,10 +13,10 @@
       relativenumber = true;
       };
 
-    colorschemes.catppuccin = {
+    colorschemes.gruvbox = {
       enable = true;
       settings = {
-        flavour = "mocha";
+        contrast = "hard";
 	transparent_background = true;
 	};
      };

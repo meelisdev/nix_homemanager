@@ -22,6 +22,6 @@
    };
   };
 
-  wayland.windowManager.niri.enable = true;
+#  wayland.windowManager.niri.enable = true;
 
 }
