@@ -14,7 +14,7 @@
     ./yazi.nix
     ./bash.nix
     ./git.nix
-    ./home_packages.nix
+    ./packages.nix
   ];
 
   # Let Home Manager install and manage itself.

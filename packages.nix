@@ -3,12 +3,8 @@
 {
 
   programs.keepassxc.enable = true;
-
-  imports = [ inputs.nix-flatpak.homeManagerModules.nix-flatpak ];
-
-  services.flatpak.packages = [ "app.zen_browser.zen" ];
-
-  # ...your existing config...
+  
+  services.dwm-status.enable = true;
 
 #  programs.firefox.enable = true;
 

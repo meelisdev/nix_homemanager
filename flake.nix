@@ -10,10 +10,10 @@
       url = "github:nix-community/home-manager";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    nixvim = {
-      url = "github:nix-community/nixvim";
-      inputs.nixpkgs.follows = "nixpkgs";
-      };
+#    nixvim = {
+#      url = "github:nix-community/nixvim";
+#      inputs.nixpkgs.follows = "nixpkgs";
+#      };
 
     stylix = { 
       url = "github:danth/stylix";
@@ -26,7 +26,7 @@
   
 
   outputs =
-    { nixpkgs, home-manager, self, stylix, nixvim, ... }@inputs:
+    { nixpkgs, home-manager, self, stylix, ... }@inputs:
     let
       system = "x86_64-linux";
       pkgs = nixpkgs.legacyPackages.${system};
@@ -38,10 +38,10 @@
         extraSpecialArgs = { inherit inputs; };
         modules = [
           ./home.nix
-	  ./nixvim.nix
+#	  ./nixvim.nix
 	  ./stylix.nix
 	  stylix.homeModules.stylix
-	  inputs.nix-flatpak.nixosModules.nix-flatpak
+#	  inputs.nix-flatpak.homeManagerModules.nix-flatpak
         ];
 
 
